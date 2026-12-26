@@ -17,7 +17,8 @@
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.7",
     "reactflow": "^11.11.4",
-    "recharts": "^3.11.3"
+    "recharts": "^3.11.3",
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
