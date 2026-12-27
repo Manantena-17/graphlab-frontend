@@ -131,8 +131,8 @@ describe.skipIf(!BACKEND_URL || !BACKEND_WRITE)('graphApi + backend Java (cycle 
       const error = await apiErrorOf(api.getGraph(id as Id))
       expect(error.status).toBe(404)
       id = null
-    } finally {
+        } finally {
       if (id !== null) await api.deleteGraph(id).catch(() => undefined) // nettoyage en cas d'échec
     }
-  })
+  }, 20_000)
 })
